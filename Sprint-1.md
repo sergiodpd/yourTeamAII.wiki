@@ -1,4 +1,4 @@
-<h1>Sprint 1</h1>
+<h3>Breve intro. </h3>
 <p><a href="https://docs.google.com/document/d/1wLGqokYi7KJad8we4dgg7cIY5gn-WAUw/edit#heading=h.antg8pz0w7mu">
 Evaluación de mejoras
 </a></p>
