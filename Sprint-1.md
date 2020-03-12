@@ -14,3 +14,5 @@ Registro de cambios
 <p><a href="https://github.com/sergiodpd/yourTeamAII/wiki/Evaluaci%C3%B3n-de-mejoras">
 Calculadora de productividad
 </a></p>
+
+<a href="https://github.com/sergiodpd/yourTeamAII/wiki">Vuelva a página de inicio</a>
